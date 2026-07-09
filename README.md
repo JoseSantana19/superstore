@@ -40,7 +40,7 @@ Cada página contém:
 
 ---
 
-# 5. Cração do Design e Ajustes Estéticos
+# 5. Criação do Design e Ajustes Estéticos
 - Criação dos planos de fundo no **PowerPoint**  
 - Importação dos fundos para o Power BI  
 - Ajustes finos: paleta de cores, formatos dos dados, descrições dos campos, legendas e títulos
